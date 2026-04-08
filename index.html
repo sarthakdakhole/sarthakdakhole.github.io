@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarthak Dakhole</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #0f172a;
+    color: white;
+    scroll-behavior: smooth;
+}
+
+/* NAVBAR */
+nav {
+    position: fixed;
+    width: 100%;
+    background: rgba(15,23,42,0.8);
+    backdrop-filter: blur(10px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    z-index: 1000;
+}
+
+nav a {
+    color: white;
+    margin: 0 12px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #7c3aed;
+}
+
+/* ICON LINKS */
+.icon-link {
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.icon-link:hover {
+    transform: scale(1.2);
+}
+
+/* HERO */
+header {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,#2563eb,#7c3aed);
+    text-align: center;
+    animation: fadeIn 2s ease-in;
+}
+
+header h1 {
+    font-size: 50px;
+}
+
+header p {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.btn {
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #0f172a;
+    border-radius: 8px;
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    background: #020617;
+}
+
+/* SECTIONS */
+section {
+    padding: 80px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    margin-bottom: 30px;
+    border-left: 4px solid #7c3aed;
+    padding-left: 10px;
+}
+
+/* CARDS */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+    background: #334155;
+}
+
+.icon {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #7c3aed;
+}
+
+/* SKILLS */
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill {
+    background: #1e293b;
+    padding: 10px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+/* CONTACT LINKS */
+#contact a {
+    color: #7c3aed;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #020617;
+    font-size: 14px;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+
+    <!-- Icons -->
+    <a href="https://github.com/yourusername" target="_blank" class="icon-link">
+        <i class="fab fa-github"></i>
+    </a>
+
+    <a href="https://www.linkedin.com/in/sarthak-dakhole-53431b335" target="_blank" class="icon-link">
+        <i class="fab fa-linkedin"></i>
+    </a>
+</nav>
+
+<!-- HERO -->
+<header>
+    <h1>Sarthak Dakhole</h1>
+    <p>AI & ML Enthusiast | Developer</p>
+    <a class="btn" href="https://drive.google.com/file/d/1Is036eklnZZP2WBlJ119jg82ElipDXT5/view?usp=share_link" download>Download Resume</a>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a Computer Science student from VIT Pune passionate about Artificial Intelligence,
+        Machine Learning, and building impactful real-world solutions.
+    </p>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="card-container">
+
+        <div class="card">
+            <div class="icon">🤖</div>
+            <h3>AI Data Quality Tool</h3>
+            <p>Improves dataset quality using ML techniques.</p>
+            <a class="btn" href="https://github.com/yourusername/project1" target="_blank">GitHub</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚡</div>
+            <h3>Energy Prediction</h3>
+            <p>Predicts electricity usage trends.</p>
+            <a class="btn" href="https://github.com/yourusername/project2" target="_blank">GitHub</a>
+        </div>
+
+        <div class="card">
+            <div class="icon">💬</div>
+            <h3>Chat Application</h3>
+            <p>Real-time client-server messaging system.</p>
+            <a class="btn" href="https://github.com/yourusername/project3" target="_blank">GitHub</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="skill">Python</div>
+        <div class="skill">Machine Learning</div>
+        <div class="skill">Java</div>
+        <div class="skill">C++</div>
+        <div class="skill">React</div>
+        <div class="skill">Node.js</div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+    <h2>Contact</h2>
+    <p>📧 sarthak.dakhole24@vit.edu</p>
+
+    <p>
+        <i class="fab fa-github"></i>
+        <a href="https://github.com/sarthakdakhole" target="_blank"> GitHub</a>
+    </p>
+
+    <p>
+        <i class="fab fa-linkedin"></i>
+        <a href="https://www.linkedin.com/in/sarthak-dakhole-53431b335" target="_blank"> LinkedIn</a>
+    </p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    © 2026 Sarthak Dakhole | Portfolio
+</footer>
+
+</body>
+</html>
